@@ -136,7 +136,7 @@ def parse_eml(filePath: str):
     email_input: EmailInput = {
         "sender_email": msg.get('From'),#from_header,  
         "subject": msg.get("Subject"),
-        "body": msg.get_body(preferencelist=("html", "plain")).get_content()
+        "body": msg.get_body(preferencelist=("html", "plain")).get_content(),
     }
     evidence: Evidence = {
         "sender_domain": _extract_domain(from_header),
